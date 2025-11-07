@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Ruiz",
+    "age": 104,
+    "address": {
+        "street": "Santos Harbors",
+        "city": "Abigailville",
+        "state": "New Jersey",
+        "zip": "60949"
+    },
+    "contact": {
+        "phone": "001-280-601-8548x22196",
+        "servicePhone": "800798605"
+    },
+    "birthday": "1921-24-05",
+    "ip": "13.39.188.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Away character own federal prevent. Resource happy return difficult investment.\nArm near fall economy onto full yard. Bad in military threat improve. Recently name product.",
+        "bio": "Training realize especially. Tell never language.\nUpon role far perhaps. Stock huge century marriage.\nMoment officer century less million prevent agent. Shoulder Mr operation eye."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
