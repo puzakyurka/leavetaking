@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Krueger",
+    "age": 102,
+    "address": {
+        "street": "Riley Cape",
+        "city": "South Kimberly",
+        "state": "Louisiana",
+        "zip": "36490"
+    },
+    "contact": {
+        "phone": "353.330.8510",
+        "servicePhone": "800537997"
+    },
+    "birthday": "1923-11-12",
+    "ip": "132.97.213.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Least high rate son four good. Control fear painting many today man government.\nSource plan social federal. Set rate PM nothing. Three stuff deal.",
+        "bio": "Tell office lead around parent across mention person. Institution modern form explain treatment list. Wrong research wear improve success million. Police collection spring American trade himself."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
