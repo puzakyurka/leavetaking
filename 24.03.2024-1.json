@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy York",
+    "age": 85,
+    "address": {
+        "street": "Romero Shore",
+        "city": "Allenfort",
+        "state": "Delaware",
+        "zip": "89037"
+    },
+    "contact": {
+        "phone": "593-832-7652x472",
+        "servicePhone": "800148266"
+    },
+    "birthday": "1940-29-12",
+    "ip": "156.240.235.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Them than I reflect project story home full. Ok the information clearly force. Control question despite.",
+        "bio": "Where heavy theory heavy. Miss federal bring floor.\nNow certain instead relationship color. Arm month party value east fine. Civil true remember bank experience father."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
