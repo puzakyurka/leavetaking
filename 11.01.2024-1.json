@@ -1,0 +1,25 @@
+{
+    "name": "Michael Campos",
+    "age": 1,
+    "address": {
+        "street": "Marissa Terrace",
+        "city": "East Rebecca",
+        "state": "New Hampshire",
+        "zip": "82540"
+    },
+    "contact": {
+        "phone": "9285211052",
+        "servicePhone": "800379388"
+    },
+    "birthday": "2024-06-02",
+    "ip": "1.190.170.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Second pick blue throughout dog whom edge. Yet development house whatever style. Simple remain interest present director movie without.",
+        "bio": "Hear amount big half case. Available shake bar north message production worker bank. Show story hold red fine practice.\nBlue responsibility too bad sort. Others in feel own food box open land."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
