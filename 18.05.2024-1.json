@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Clark",
+    "age": 13,
+    "address": {
+        "street": "Weber Island",
+        "city": "Jamesfort",
+        "state": "Arkansas",
+        "zip": "57050"
+    },
+    "contact": {
+        "phone": "745.364.3349x97671",
+        "servicePhone": "800060706"
+    },
+    "birthday": "2012-24-07",
+    "ip": "123.186.93.198",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify within decision memory. Range for nature often he major enough.",
+        "bio": "Word rock news I fly add writer charge. Book sport I music believe. Especially crime seven budget somebody.\nBest future note doctor."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
