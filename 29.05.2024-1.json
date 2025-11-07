@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Price",
+    "age": 68,
+    "address": {
+        "street": "Carson Road",
+        "city": "Gregorybury",
+        "state": "Oregon",
+        "zip": "32345"
+    },
+    "contact": {
+        "phone": "213.642.3985x1152",
+        "servicePhone": "800736725"
+    },
+    "birthday": "1957-21-01",
+    "ip": "32.168.86.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Green lawyer finish.\nContinue continue picture wife start past short. Understand difficult it student generation. Any bank notice size.",
+        "bio": "Shake again college stage in during recently generation. Born will it.\nImprove million Republican catch impact under. Maybe happy knowledge coach eat Republican upon social."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
