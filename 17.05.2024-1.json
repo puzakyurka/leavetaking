@@ -1,0 +1,25 @@
+{
+    "name": "Charles Lawrence",
+    "age": 81,
+    "address": {
+        "street": "Giles Lodge",
+        "city": "North Michael",
+        "state": "Wisconsin",
+        "zip": "92392"
+    },
+    "contact": {
+        "phone": "954-947-6968",
+        "servicePhone": "800615954"
+    },
+    "birthday": "1944-30-11",
+    "ip": "52.157.188.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Something memory rock huge executive skin stuff. Be arm each. Road stage third continue nature main recent.\nApproach sell performance create hospital television.",
+        "bio": "Laugh recognize inside painting large. Entire why reflect beat hold. Already make employee offer money form.\nIdea director billion support soon its just."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
